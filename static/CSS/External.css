@@ -1,0 +1,21 @@
+body{
+    background-color: aliceblue;
+font-family: Arial;
+}
+h3{
+    color:aqua
+    text-decoration: underline;
+    text-align: center;
+}
+table{
+    width: 50%;
+    margin: 20px auto;
+}
+th{
+    border: 1px solid lightsalmon;
+   background-color: lightgray;
+}
+td{
+    border: 1px solid lightblue;
+}
+ 

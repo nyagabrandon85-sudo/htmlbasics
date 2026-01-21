@@ -1,0 +1,41 @@
+body{
+    background-color: darkkhaki;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+h2{
+    color: maroon;
+    text-align: center;
+}
+
+#myform{
+    background-color: silver;
+    width: 300px;
+    border: 2px solid whitesmoke;
+    margin: 10px auto;
+    padding:20px;
+    border-radius: 5px;
+
+
+}
+input, textarea{
+    width: 100%;
+    border: 1px solid plum;
+    border-radius: 5px;
+    padding:5px;
+}
+lable{
+    font-weight: bold;
+    display: block;
+}
+#mybtn{
+    background-color: lightsteelblue;
+    width:100%;
+    border:1px;
+    font-weight:bold;
+    color: black;
+    padding: 5px;
+    cursor: pointer;
+}
+#mybtn:hover{
+    background-color: plum;
+}
